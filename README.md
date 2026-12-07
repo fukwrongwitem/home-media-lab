@@ -9,7 +9,7 @@ Credentials and API keys are kept out of this repo.
 | Area | Services |
 |------|----------|
 | Playback | Jellyfin as a native Windows service. The compose file still has a `jellyfin` service for a future Linux move |
-| DNS (optional) | Pi-hole + Unbound; on Windows, a small host forwarder owns port 53 |
+| DNS (optional, suspended since 2026-11-29) | Pi-hole + Unbound; on Windows, a small host forwarder owns port 53 |
 | Compress (optional) | Unmanic (overnight / idle only) |
 | Dashboard | Homarr |
 | Stats | Jellystat (Jellyfin watch history, own compose project in `jellystat/`) |
@@ -55,6 +55,8 @@ Gaming PC (Windows 11 + Docker Desktop / WSL2)
 12. Nightly downtime with Windows Task Scheduler: stop Jellyfin and the media containers at 1 AM, start them at 8 AM, keep DNS up, and handle a PC that was off or booted late ([nightly-downtime.md](docs/nightly-downtime.md))
 13. Jellystat for Jellyfin playback history, kept as a separate memory-capped stack that talks to the native Jellyfin service ([jellystat.md](docs/jellystat.md))
 14. Tuned Unbound's cache (prefetch + serve-expired) so repeat lookups come back from cache instead of a full recursive walk ([dns.md](docs/dns.md))
+15. Hyper-V off by default and switched on (with a reboot) only when I need Docker; Jellyfin keeps playing either way ([hyperv-toggle.md](docs/hyperv-toggle.md))
+16. Suspended the Pi-hole/Unbound DNS profile, keeping the config for later ([dns.md](docs/dns.md))
 
 ## Repo contents
 

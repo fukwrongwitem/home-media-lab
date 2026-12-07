@@ -2,6 +2,8 @@
 
 Optional profile: `dns` (also included in `full`).
 
+> **Status (2026-11-29): suspended.** I stopped Pi-hole and Unbound, turned off their auto-start,. The config is kept, so I can bring the profile back later.
+
 ## What each piece does
 
 - **Pi-hole** — ad and telemetry blocking for the LAN, with a web admin UI.

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-29 - DNS profile suspended
+- Stopped Pi-hole and Unbound and turned off their auto-start
+- Config is kept so the `dns` profile can come back later - status note at the top of [docs/dns.md](docs/dns.md)
+
+## 2026-11-24 - Hyper-V only when I need Docker
+- Hyper-V is now off by default on the media PC; I switch it on (and reboot) only when I need Docker Desktop and the containers
+- Jellyfin is a native Windows service, so playback keeps working with Hyper-V off
+- Notes in [docs/hyperv-toggle.md](docs/hyperv-toggle.md)
+
 ## 2026-10-22 - Jellystat and Unbound cache tuning
 - Added Jellystat (playback stats and watch history for Jellyfin) as its own small compose project with Postgres 16, memory-capped at 256 MB / 512 MB
 - It reaches the native Jellyfin service through `host.docker.internal`; secrets stay in a local `.env`
